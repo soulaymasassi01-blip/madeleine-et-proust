@@ -8,3 +8,4 @@ test-results
 playwright-report
 *.tsbuildinfo
 .tmp
+/Madeleine et Proust - site complet.html
