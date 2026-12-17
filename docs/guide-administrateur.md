@@ -16,7 +16,7 @@ L'administration se trouve à l'adresse `/admin`. Le tableau de bord indique ce 
 
 - **Droits d'image.** Un fichier sans autorisation reste invisible sur le site, même s'il est associé à une fiche.
 - **Archiver ou supprimer.** Archiver retire du site et garde les informations. Supprimer est définitif et réservé aux administrateurs.
-- **Vidéos.** 80 Mo au maximum. Une boucle de 15 à 25 secondes se charge bien mieux que le film entier.
+- **Vidéos.** 50 Mo au maximum. Une boucle de 15 à 25 secondes se charge bien mieux que le film entier.
 - **Excel.** Import, export et prix : téléchargez le CSV, modifiez-le, réimportez-le. Gardez la colonne « id ».
 
 ## Rôles

@@ -17,6 +17,8 @@ const dort = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const idLigne = (t: string, id: string) => `l${createHash("sha1").update(`${t}:${id}`).digest("hex").slice(0, 35)}`;
 
 if (!(await existe(() => db.get({ databaseId: BASE })))) { await db.create({ databaseId: BASE, name: "Madeleine et Proust" }); console.log("Base créée"); }
+// SANS_SCHEMA=1 : la table a été créée ailleurs (console), la clé n’a pas les droits « tables ».
+if (!process.env.SANS_SCHEMA) {
 if (!(await existe(() => db.getTable({ databaseId: BASE, tableId: LIGNES })))) { await db.createTable({ databaseId: BASE, tableId: LIGNES, name: "Lignes", permissions: [], rowSecurity: false }); console.log("Table créée"); }
 const cols = (await db.listColumns({ databaseId: BASE, tableId: LIGNES })).columns.map((x) => (x as { key: string }).key);
 if (!cols.includes("table")) await db.createVarcharColumn({ databaseId: BASE, tableId: LIGNES, key: "table", size: 40, required: true });
@@ -27,9 +29,10 @@ for (let i = 0; i < 60; i++) { const l = (await db.listColumns({ databaseId: BAS
 const idx = (await db.listIndexes({ databaseId: BASE, tableId: LIGNES })).indexes.map((x) => x.key);
 if (!idx.includes("par_table")) await db.createIndex({ databaseId: BASE, tableId: LIGNES, key: "par_table", type: TablesDBIndexType.Key, columns: ["table", "cle"] });
 console.log("Colonnes et index prêts");
+}
 
 const perms = ["admin", "editor"].flatMap((l) => [Permission.create(Role.label(l)), Permission.update(Role.label(l)), Permission.delete(Role.label(l))]);
-if (!(await existe(() => st.getBucket({ bucketId: SEAU })))) await st.createBucket({ bucketId: SEAU, name: "Médias", permissions: [Permission.read(Role.any()), ...perms], fileSecurity: false, maximumFileSize: 50 * 1024 * 1024, allowedFileExtensions: ["jpg", "jpeg", "png", "webp", "avif", "mp4", "webm"] });
+if (!(await existe(() => st.getBucket({ bucketId: SEAU })))) await st.createBucket({ bucketId: SEAU, name: "Médias", permissions: [Permission.read(Role.any()), ...perms], fileSecurity: false, maximumFileSize: 50_000_000, allowedFileExtensions: ["jpg", "jpeg", "png", "webp", "avif", "mp4", "webm"] });
 console.log("Stockage des médias prêt");
 
 const deja = new Set<string>(); let apres: string | undefined;

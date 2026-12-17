@@ -1,16 +1,17 @@
 import "server-only";
 import { createHash } from "node:crypto";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { Account, Client, Query, TablesDB, Users } from "node-appwrite";
 import type { Database, Table } from "@/domain/types";
 import { schemas } from "@/domain/types";
-import { APPWRITE_ENDPOINT, APPWRITE_KEY, APPWRITE_PROJECT } from "./env";
+import { APPWRITE_ENDPOINT, APPWRITE_PROJECT } from "./env";
 
 /**
  * Stockage Appwrite. Chaque ligne du modèle (création, média, demande…) est une ligne de la table « lignes » :
  * le nom de la table d'origine, son identifiant et le contenu JSON. Les règles métier (schémas, rôles,
  * unicité, liens, journal) restent celles de MagasinDemo, appliquées côté serveur avant chaque écriture.
- * La clé d'API ne quitte jamais le serveur ; la table n'a aucune permission publique.
+ * La clé d'API ne quitte jamais le serveur ; la table n'a aucune permission publique. Hébergé sur Appwrite Sites,
+ * le site reçoit une clé éphémère sur l'en-tête « x-appwrite-key » de chaque requête : aucune clé n'est stockée.
  */
 export const BASE = "madeleine";
 export const LIGNES = "lignes";
@@ -18,16 +19,16 @@ export const SEAU = "medias";
 export const COOKIE = "mp-session";
 
 const base = () => new Client().setEndpoint(APPWRITE_ENDPOINT).setProject(APPWRITE_PROJECT);
-export const clientServeur = () => base().setKey(APPWRITE_KEY);
+async function cle() { const k = process.env.APPWRITE_API_KEY || (await headers()).get("x-appwrite-key"); if (!k) throw new Error("Clé Appwrite absente"); return k; }
+export const clientServeur = async () => base().setKey(await cle());
 /** Client sans clé ni session : réinitialisation du mot de passe. */
 export const clientInvite = () => base();
 export async function clientSession() {
   const s = (await cookies()).get(COOKIE)?.value; if (!s) return null;
   return base().setSession(s);
 }
-export const tables = () => new TablesDB(clientServeur());
-export const utilisateurs = () => new Users(clientServeur());
-export const compteServeur = () => new Account(clientServeur());
+export const tables = async () => new TablesDB(await clientServeur());
+export const utilisateurs = async () => new Users(await clientServeur());
 
 /** Identifiant Appwrite stable (36 caractères au plus) dérivé de la table et de l'identifiant. */
 export const idLigne = (t: string, id: string) => `l${createHash("sha1").update(`${t}:${id}`).digest("hex").slice(0, 35)}`;
@@ -43,7 +44,7 @@ export const oublierCache = () => { g.__mpCache = undefined; };
 
 export async function lireTout(prive: boolean): Promise<Database> {
   if (!prive && g.__mpCache && Date.now() - g.__mpCache.at < 20_000) return structuredClone(g.__mpCache.db);
-  const db = vide(); const t = tables(); let apres: string | undefined;
+  const db = vide(); const t = await tables(); let apres: string | undefined;
   for (;;) {
     const r = await t.listRows<Brute & import("node-appwrite").Models.Row>({ databaseId: BASE, tableId: LIGNES, queries: [Query.limit(500), Query.orderAsc("$id"), ...(apres ? [Query.cursorAfter(apres)] : [])], total: false });
     for (const l of r.rows) { const l2 = db[l.table as Table] as unknown[] | undefined; if (l2) try { l2.push(JSON.parse(l.data)); } catch { /* ligne illisible ignorée */ } }
@@ -56,7 +57,7 @@ export async function lireTout(prive: boolean): Promise<Database> {
 
 /** Écrit seulement ce qui a changé entre deux états de la base. */
 export async function persister(avant: Database, apres: Database) {
-  const t = tables(); const ecrire: object[] = []; const effacer: string[] = [];
+  const t = await tables(); const ecrire: object[] = []; const effacer: string[] = [];
   for (const nom of Object.keys(schemas) as Table[]) {
     const a = new Map((avant[nom] as { id: string }[]).map((r) => [r.id, JSON.stringify(r)]));
     const b = new Map((apres[nom] as { id: string }[]).map((r) => [r.id, JSON.stringify(r)]));

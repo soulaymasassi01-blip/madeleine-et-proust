@@ -15,7 +15,7 @@ export interface AdminApi {
   deconnecter(partout?: boolean): Promise<void>;
 }
 export const TYPES_MEDIAS = ["image/webp", "image/jpeg", "image/png", "image/avif", "video/mp4", "video/webm"];
-export const TAILLE_MAX = 80 * 1024 * 1024;
+export const TAILLE_MAX = 50_000_000;
 
 /** Signature binaire du fichier : l'extension et le type annoncés ne suffisent pas. */
 export function typeReel(b: Uint8Array): string | null {

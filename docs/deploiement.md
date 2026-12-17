@@ -1,36 +1,41 @@
-# Mise en ligne
+# Mise en ligne (Appwrite)
 
-## Démonstration privée
+Le site et l'administration sont hébergés sur **Appwrite Sites**, avec la base, les comptes et les médias dans le même projet Appwrite (région Frankfurt).
 
-1. Importez le dépôt dans Vercel.
-2. Ajoutez `DEMO_MODE=true` et un `DEMO_PASSWORD`. Le navigateur demandera ce mot de passe (le nom d'utilisateur est libre).
-3. Déployez. La démonstration n'est pas indexée.
+- Adresse : https://madeleine-et-proust.appwrite.network
+- Administration : https://madeleine-et-proust.appwrite.network/admin
+- Projet Appwrite : « Madeleine et Proust », ID `6b24162800221937abdc`, site `madeleine-et-proust`
 
-Sur Vercel, les modifications de la démonstration sont temporaires et peuvent disparaître à tout moment. Pour un rendez-vous, préférez le fichier HTML ou un ordinateur local.
+## Comment c'est organisé
 
-## Production
+- **Base** `madeleine`, table `lignes` : chaque contenu (création, média, demande, compte…) est une ligne avec sa table d'origine et son JSON. Aucune permission publique : seul le serveur du site y accède.
+- **Clé** : aucune clé stockée. Appwrite Sites fournit au site une clé éphémère sur chaque requête (droits : rows, users, sessions.write).
+- **Stockage** `medias` : imports de l'administration (50 Mo maximum par fichier) et les six vidéos de `public/film`, servies par redirection depuis `/film/*.mp4`. Les photos de `public/film` font partie du site.
+- **Comptes** : utilisateurs Appwrite. Le rôle (administrateur ou éditeur) est dans la fiche « profil » et en libellé de l'utilisateur. Invitation et « mot de passe oublié » passent par l'e-mail de récupération d'Appwrite.
+- **Plateformes Web** déclarées : `madeleine-et-proust.appwrite.network` et `localhost`. Ajoutez votre futur nom de domaine ici aussi.
 
-L’accord de la maison sur les images est acquis ; reste à traiter les points de `missing-information.md`.
+## Redéployer
 
-1. **Supabase.** Créez un projet, puis :
-   ```bash
-   npx supabase link --project-ref VOTRE_PROJET
-   npx supabase db push --include-seed
-   ```
-2. **Connexion.** Dans Authentication, désactivez l'inscription libre, ajoutez `https://VOTRE_DOMAINE/auth/confirm` aux adresses de redirection et configurez un serveur d'envoi d'e-mails.
-3. **Premier administrateur.** Créez le compte dans Authentication, puis exécutez :
-   ```sql
-   insert into public.profiles (id, email, full_name, role)
-   select id, email, 'Prénom Nom', 'admin' from auth.users where email = 'adresse@exemple.tn';
-   ```
-   Les suivants s'invitent depuis l'administration.
-4. **Vercel.** Renseignez les variables de `.env.example` avec `DEMO_MODE=false`. `SUPABASE_SERVICE_ROLE_KEY` est un secret : jamais de préfixe `NEXT_PUBLIC_`.
-5. **Domaine.** Ajoutez-le dans Vercel ; le HTTPS est automatique.
-6. **Recette.** Connexion, invitation, import d'une image et d'une vidéo, envoi d'une demande, réinitialisation du mot de passe.
+Console Appwrite > Sites > Madeleine et Proust > Deployments > Create deployment > Manual, avec une archive du dépôt **sans** `node_modules`, `.next` ni les `.mp4` de `public/film` (limite de taille du plan gratuit) :
 
-## Après la mise en ligne
+```bash
+tar --exclude=./node_modules --exclude=./.next --exclude=./dist-demo --exclude=./.git --exclude=./tests --exclude=./docs/captures --exclude="./public/film/*.mp4" -czf code.tar.gz .
+```
 
-- **Sauvegardes** : activez celles de Supabase selon l'offre choisie. La base et les fichiers se sauvegardent séparément.
-- **Conservation** : fixez une durée pour les demandes clients et supprimez les plus anciennes.
-- **Fichiers sans autorisation** : le site ne les affiche pas, mais leur adresse directe reste accessible à qui la connaît. N'importez rien de confidentiel.
-- **Mises à jour** : `npm audit` et `npm outdated` chaque mois.
+Réglages du site : framework Next.js, Node 22, SSR, `npm ci`, `npm run build`, sortie `./.next`. Variables : `NEXT_PUBLIC_APPWRITE_ENDPOINT`, `NEXT_PUBLIC_APPWRITE_PROJECT_ID`, `NEXT_PUBLIC_SITE_URL`, `RATE_LIMIT_SALT`.
+
+## Nouveau projet Appwrite
+
+Créez la table `lignes` (colonnes `table` varchar 40, `rid` varchar 120, `cle` varchar 64, `data` mediumtext ; index `par_table` sur `table, cle`) ou laissez le script le faire avec une clé ayant les droits tables, puis :
+
+```bash
+NEXT_PUBLIC_APPWRITE_ENDPOINT=https://fra.cloud.appwrite.io/v1 NEXT_PUBLIC_APPWRITE_PROJECT_ID=… APPWRITE_API_KEY=… ADMIN_EMAIL=… ADMIN_PASSWORD=… npm run appwrite:setup
+```
+
+## Domaine personnalisé
+
+Sites > Madeleine et Proust > Domains > Add domain, puis ajoutez le domaine en plateforme Web et changez `NEXT_PUBLIC_SITE_URL`, et redéployez.
+
+## En local
+
+Sans variables Appwrite, `npm run dev` démarre en démonstration (données dans `.demo-data/`, rien n'est envoyé).

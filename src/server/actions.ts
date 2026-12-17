@@ -40,7 +40,7 @@ export async function chargerAdmin() {
 export async function enregistrer<T extends Table>(t: T, row: unknown): Promise<Resultat<Row<T>>> {
   const s = await session(); if (!s) return refus("Votre session a expiré. Reconnectez-vous"); if (!estTable(t)) return refus("Contenu inconnu");
   if (DEMO) { const r = magasin().enregistrer(t, row, s.role, s.email); if (r.ok) revalidatePath("/", "layout"); return r; }
-  if (t === "profiles" && s.role === "admin") { const p = row as { id?: string; role?: string }; if (p.id && (p.role === "admin" || p.role === "editor")) await utilisateurs().updateLabels({ userId: p.id, labels: [p.role] }).catch(() => undefined); }
+  if (t === "profiles" && s.role === "admin") { const p = row as { id?: string; role?: string }; if (p.id && (p.role === "admin" || p.role === "editor")) await (await utilisateurs()).updateLabels({ userId: p.id, labels: [p.role] }).catch(() => undefined); }
   return avecBase((m) => m.enregistrer(t, row, s.role, s.email));
 }
 export async function enregistrerLot<T extends Table>(t: T, rows: unknown[], resume: string): Promise<Resultat<number>> {
@@ -59,7 +59,7 @@ export async function supprimer(t: Table, id: string): Promise<Resultat> {
 export async function preparerDepot(type: string, taille: number): Promise<Resultat<{ put: string; url: string }>> {
   const s = await session(); if (!s) return refus("Votre session a expiré. Reconnectez-vous");
   if (!TYPES_MEDIAS.includes(type)) return refus("Format non pris en charge. Utilisez JPG, PNG, WebP, AVIF, MP4 ou WebM");
-  if (!(taille > 0 && taille <= TAILLE_MAX)) return refus("Le fichier dépasse 80 Mo");
+  if (!(taille > 0 && taille <= TAILLE_MAX)) return refus("Le fichier dépasse 50 Mo");
   const nom = `${randomUUID()}.${type.split("/")[1].replace("jpeg", "jpg")}`;
   if (DEMO) return { ok: true, data: { put: `/api/demo-media/${nom}`, url: `/api/demo-media/${nom}` } };
   const c = await clientSession(); if (!c) return refus("Votre session a expiré. Reconnectez-vous");
@@ -71,7 +71,7 @@ export async function inviter(email: string, nom: string, role: Role): Promise<R
   const p = z.object({ email: z.string().email(), nom: z.string().max(100), role: z.enum(["admin", "editor"]) }).safeParse({ email, nom, role }); if (!p.success) return { ok: false, erreurs: erreursDe(p.error) };
   if (DEMO) { const r = magasin().enregistrer("profiles", { id: newId(), email, full_name: nom, role, active: true }, s.role, s.email); return r.ok ? { ok: true, data: null } : r; }
   try {
-    const u = utilisateurs(); const ex = await u.list({ queries: [Query.equal("email", email)] }); const id = ex.users[0]?.$id ?? (await u.create({ userId: ID.unique(), email, password: randomUUID() + randomUUID(), name: nom || undefined })).$id;
+    const u = await utilisateurs(); const ex = await u.list({ queries: [Query.equal("email", email)] }); const id = ex.users[0]?.$id ?? (await u.create({ userId: ID.unique(), email, password: randomUUID() + randomUUID(), name: nom || undefined })).$id;
     await u.updateLabels({ userId: id, labels: [role] });
     const r = await avecBase((m) => m.enregistrer("profiles", { id, email, full_name: nom, role, active: true }, s.role, s.email)); if (!r.ok) return r;
     await new Account(clientInvite()).createRecovery({ email, url: `${SITE_URL}/auth/confirm` });
@@ -93,7 +93,7 @@ export async function envoyerDemande(r: unknown): Promise<{ ok: boolean; erreurs
   const ip = (await headers()).get("x-forwarded-for")?.split(",")[0].trim() ?? "inconnue";
   const empreinte = createHash("sha256").update(`${process.env.RATE_LIMIT_SALT ?? ""}${new Date().toISOString().slice(0, 10)}${ip}`).digest("hex");
   try {
-    const t = tables(); const recent = await t.listRows({ databaseId: BASE, tableId: LIGNES, queries: [Query.equal("table", "requests"), Query.equal("cle", empreinte), Query.greaterThan("$createdAt", new Date(Date.now() - 3600_000).toISOString()), Query.limit(10)] });
+    const t = await tables(); const recent = await t.listRows({ databaseId: BASE, tableId: LIGNES, queries: [Query.equal("table", "requests"), Query.equal("cle", empreinte), Query.greaterThan("$createdAt", new Date(Date.now() - 3600_000).toISOString()), Query.limit(10)] });
     if (recent.rows.length >= 5) return { ok: false, erreurs: { consent: "Plusieurs demandes viennent d’être envoyées. Réessayez plus tard ou appelez la boutique" } };
     const v = valider("requests", { ...d, id: newId(), status: "new", notes: "", created_at: new Date().toISOString() }); if (!v.ok) return { ok: false, erreurs: v.erreurs };
     const row = ligne("requests", v.data.id, JSON.stringify(v.data), empreinte); const { $id, ...data } = row;
@@ -106,7 +106,7 @@ export async function envoyerDemande(r: unknown): Promise<{ ok: boolean; erreurs
 export async function seConnecter(_: unknown, f: FormData): Promise<{ erreur: string }> {
   if (DEMO) { (await cookies()).set("demo-role", f.get("role") === "editor" ? "editor" : "admin", { httpOnly: true, sameSite: "lax", path: "/" }); redirect("/admin"); }
   try {
-    const ses = await new Account(clientServeur()).createEmailPasswordSession({ email: String(f.get("email")), password: String(f.get("password")) });
+    const ses = await new Account(await clientServeur()).createEmailPasswordSession({ email: String(f.get("email")), password: String(f.get("password")) });
     (await cookies()).set(COOKIE, ses.secret, { httpOnly: true, secure: process.env.NODE_ENV === "production", sameSite: "lax", path: "/", expires: new Date(ses.expire) });
   } catch { return { erreur: "Adresse ou mot de passe incorrect" }; }
   redirect("/admin");

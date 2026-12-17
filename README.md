@@ -2,7 +2,7 @@
 
 Site vitrine et administration pour la maison de haute pâtisserie de la cheffe Kawther Hattab.
 
-**Droits d'image : accord obtenu.** La maison autorise l'utilisation de tous les films, du logo, des portraits et des photographies (`public/film`). Ils sont marqués « Autorisé » dans la médiathèque et s'affichent aussi sur le site public. Sans Supabase configuré, le site démarre en mode démonstration (aucune donnée envoyée, pas d'indexation).
+**Droits d'image : accord obtenu.** La maison autorise l'utilisation de tous les films, du logo, des portraits et des photographies (`public/film`). Ils sont marqués « Autorisé » dans la médiathèque et s'affichent aussi sur le site public. En ligne sur https://madeleine-et-proust.appwrite.network (Appwrite Sites + base, comptes et médias Appwrite, voir `docs/deploiement.md`). Sans Appwrite configuré, le site démarre en mode démonstration (aucune donnée envoyée, pas d'indexation).
 
 ## Démarrer
 
@@ -35,14 +35,14 @@ Il faut Node.js 20.9 ou plus récent. Sans configuration, aucun identifiant n'es
 - `src/admin` : l'administration.
 - `src/server` : accès aux données, actions, authentification.
 - `src/app` : routes Next.js.
-- `supabase` : migrations SQL, politiques de sécurité et contenu initial.
+- `scripts/appwrite-setup.ts` : prépare un projet Appwrite (base, stockage, contenu initial, premier administrateur).
 - `standalone` : assemblage de la démonstration en un fichier.
 
-Next.js 16, React 19, TypeScript, Tailwind CSS 4 (administration), Zod, Supabase. Trois bibliothèques proposées au départ ne sont pas utilisées : Motion, car les animations tiennent en CSS ; React Hook Form et TanStack Table, car les formulaires et les listes sont générés depuis une description unique dans `src/admin/app.tsx`.
+Next.js 16, React 19, TypeScript, Tailwind CSS 4 (administration), Zod, Appwrite. Trois bibliothèques proposées au départ ne sont pas utilisées : Motion, car les animations tiennent en CSS ; React Hook Form et TanStack Table, car les formulaires et les listes sont générés depuis une description unique dans `src/admin/app.tsx`.
 
 ## Vérifier
 
 ```bash
-npm run typecheck && npm test && npm run test:db
+npm run typecheck && npm test
 npm run demo:html && npm run build && npm run test:e2e
 ```

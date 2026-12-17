@@ -3,12 +3,11 @@
 | Suite | Résultat |
 | --- | --- |
 | Règles métier (`npm test`) | 18 sur 18 |
-| Base de données (`npm run test:db`) | 12 sur 12 |
 | Navigateur (`npm run test:e2e`) | 32 sur 32 |
 
 **Navigateur.** Chrome, sur l'application Next.js et sur la démonstration en un fichier. 17 pages à 375, 390, 430, 768, 1024, 1440 et 1920 px sans débordement. Contrôle automatique d'accessibilité WCAG 2.2 AA sur les pages publiques et onze écrans d'administration. Recherche, filtres, sélection, prix, création et suppression de fiche, import d'image et de vidéo, remplacement du hero, campagne, import CSV, rôles, absence de session.
 
-**Base.** Les migrations réelles s'exécutent dans PostgreSQL (PGlite) avec les rôles de Supabase. Vérifié : accès public limité au contenu publié, brouillons et demandes privés, droits de chaque rôle, limite de 5 demandes par heure.
+**Appwrite en ligne (17 décembre 2026).** Connexion administrateur, modification d'un prix visible sur le site puis annulée, import d'une photographie dans le stockage (fichier de test supprimé ensuite), pages publiques, vidéos servies depuis le stockage.
 
 **Performance.** Téléphone simulé (connexion 1,6 Mbit/s, processeur ralenti 4 fois), avec les films et les photographies en place :
 
@@ -24,7 +23,8 @@ La boucle du hero pèse 2,4 Mo sur ordinateur et 1,1 Mo sur téléphone. Le film
 
 ## Non testé
 
-- Un projet Supabase réel : connexion, e-mails, dépôt de fichiers. La recette de `deploiement.md` est indispensable.
+- La réception réelle des e-mails d'invitation et de mot de passe oublié envoyés par Appwrite.
+- L'envoi d'une demande client sur le site en ligne (pour ne pas créer de fausse demande).
 - Safari, iPhone et le navigateur intégré à Instagram. Le site suit leurs contraintes connues, mais un essai sur téléphone reste nécessaire.
 - Un lecteur d'écran. Le contrôle automatique ne détecte pas tous les problèmes.
 - Le chargement des publications Instagram depuis la démonstration. L'adresse du lecteur a été ouverte avec succès dans Chrome.
