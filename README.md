@@ -2,7 +2,7 @@
 
 Site vitrine et administration pour la maison de haute pâtisserie de la cheffe Kawther Hattab.
 
-**Droits d'image : accord obtenu.** La maison autorise l'utilisation de tous les films, du logo, des portraits et des photographies (`public/film`). Ils sont marqués « Autorisé » dans la médiathèque et s'affichent aussi sur le site public. En ligne sur https://madeleine-et-proust.appwrite.network (Appwrite Sites + base, comptes et médias Appwrite, voir `docs/deploiement.md`). Sans Appwrite configuré, le site démarre en mode démonstration (aucune donnée envoyée, pas d'indexation).
+**Droits d'image : accord obtenu.** La maison autorise l'utilisation de tous les films, du logo, des portraits et des photographies (`public/film`). Ils sont marqués « Autorisé » dans la médiathèque et s'affichent aussi sur le site public. En ligne sur https://madeleine-et-proust.appwrite.network, démonstration sur https://madeleine-et-proust-demo.appwrite.network (Appwrite Sites + base, comptes et médias Appwrite, voir `docs/deploiement.md`). Sans Appwrite configuré, le site démarre en mode démonstration (aucune donnée envoyée, pas d'indexation).
 
 ## Démarrer
 

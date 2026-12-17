@@ -4,6 +4,7 @@ Le site et l'administration sont hébergés sur **Appwrite Sites**, avec la base
 
 - Adresse : https://madeleine-et-proust.appwrite.network
 - Administration : https://madeleine-et-proust.appwrite.network/admin
+- Démonstration : https://madeleine-et-proust-demo.appwrite.network (site `madeleine-et-proust-demo`, variable `DEMO_MODE=true` : administration sans identifiant, aucune donnée réelle, non indexée ; les modifications sont temporaires et partagées entre visiteurs)
 - Projet Appwrite : « Madeleine et Proust », ID `6b24162800221937abdc`, site `madeleine-et-proust`
 
 ## Comment c'est organisé
