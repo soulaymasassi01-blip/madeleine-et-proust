@@ -1,0 +1,24 @@
+@layer theme, base, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source("../admin");
+@theme { --color-encre:#231a17; --color-gris:#6a5e59; --color-fond:#f6f3f1; --color-carte:#fff; --color-trait:#ddd5d0; --color-vin:#6b1f22; --color-vert:#2f6b3c; --color-alerte:#8a5200; }
+@layer base {
+.adm,.adm *,.adm *::before{box-sizing:border-box}
+.adm{font:400 15px/1.5 "Instrument Sans Variable",system-ui,sans-serif;color:var(--color-encre);background:var(--color-fond);min-height:100dvh}
+.adm :where(h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset,legend){margin:0;padding:0}.adm :where(ul,ol){list-style:none}.adm :where(fieldset){border:0;min-width:0}.adm :where(img,video){display:block;max-width:100%}.adm :where(a){color:inherit}
+.adm :where(button,input,select,textarea){font:inherit;color:inherit}.adm :where(button){background:none;border:0;padding:0;cursor:pointer}.adm button:disabled{opacity:.45;cursor:not-allowed}
+.adm h1{font-size:1.6rem;font-weight:600;letter-spacing:-.015em;line-height:1.2}.adm h2{font-size:1.1rem;font-weight:600}
+.adm :focus-visible{outline:2px solid var(--color-vin);outline-offset:2px}
+.adm .b{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:2.5rem;padding:.4rem 1rem;border:1px solid var(--color-trait);border-radius:6px;background:#fff;font-weight:500;text-decoration:none;white-space:nowrap}.adm .b:hover:not(:disabled){border-color:var(--color-encre)}
+.adm .b.p{background:var(--color-vin);border-color:var(--color-vin);color:#fff}.adm .b.p:hover:not(:disabled){background:#541518}
+.adm .b.d{color:#9c1c1c}
+.adm .c{display:block}.adm .c>span:first-child,.adm legend{display:block;font-weight:500;margin-bottom:.3rem}.adm .c small,.adm .aide{display:block;color:var(--color-gris);font-size:.85rem;margin-top:.25rem}
+.adm .i{width:100%;border:1px solid #b9aea8;border-radius:6px;background:#fff;padding:.5rem .7rem;min-height:2.5rem}.adm textarea.i{line-height:1.5}.adm .i[aria-invalid=true]{border-color:#b3261e;background:#fff6f5}
+.adm .e{color:#b3261e;font-size:.88rem;margin-top:.25rem}
+.adm table{width:100%;border-collapse:collapse}.adm th{text-align:left;font-weight:500;color:var(--color-gris);font-size:.88rem;padding:.6rem .75rem;white-space:nowrap}.adm td{padding:.55rem .75rem;border-top:1px solid var(--color-trait);vertical-align:middle}.adm tbody tr:hover{background:#faf7f5}
+.adm .st{display:inline-flex;align-items:center;gap:.4rem;font-size:.9rem;white-space:nowrap}.adm .st::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:#a59a94}.adm .st.ok::before{background:var(--color-vert)}.adm .st.w::before{background:#c98210}.adm .st.n::before{background:var(--color-vin)}
+.adm dialog{border:0;border-radius:10px;padding:0;color:inherit;max-height:92dvh;width:min(64rem,94vw)}.adm dialog::backdrop{background:#1b1210a8}
+.adm-nav a{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.42rem .75rem;border-radius:6px;text-decoration:none;min-height:2.3rem}.adm-nav a:hover{background:#ffffff14}.adm-nav a[aria-current]{background:#fff;color:var(--color-encre);font-weight:500}
+.adm-toast{position:fixed;left:50%;bottom:1.5rem;transform:translateX(-50%);z-index:90;background:var(--color-encre);color:#fff;padding:.75rem 1.2rem;border-radius:8px;max-width:92vw}.adm-toast.mal{background:#8f1d17}
+.adm .depot{border:1.5px dashed #a3968f;border-radius:10px;padding:1.6rem;text-align:center;background:#fff}.adm .depot.sur{border-color:var(--color-vin);background:#fdf4f2}
+}

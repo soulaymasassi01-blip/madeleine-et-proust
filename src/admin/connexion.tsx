@@ -1,0 +1,11 @@
+"use client";
+import { useActionState } from "react";
+import { EntreeDemo } from "./entree-demo";
+import { changerMotDePasse, demanderLien, seConnecter } from "@/server/actions";
+export function Connexion({ demo, expire }: { demo: boolean; expire: boolean }) {
+  const [e, f, a] = useActionState(seConnecter, { erreur: "" }); const [m, g] = useActionState(demanderLien, { message: "" });
+  return <main className="adm grid place-items-center p-5"><div className="w-full max-w-md rounded-lg border border-solid border-trait bg-carte p-7"><h1 className="mb-1">{demo ? "Espace de démonstration" : "Administration"}</h1><p className="mb-6 text-gris">Madeleine et Proust</p>{expire && <p className="e mb-4">Ce lien a expiré. Demandez-en un nouveau.</p>}
+    {demo ? <form action={f}><EntreeDemo /></form> : <><form action={f} className="grid gap-4"><label className="c"><span>E-mail</span><input className="i" name="email" type="email" autoComplete="username" required /></label><label className="c"><span>Mot de passe</span><input className="i" name="password" type="password" autoComplete="current-password" required /></label>{e.erreur && <p className="e" role="alert">{e.erreur}</p>}<button className="b p" disabled={a}>Se connecter</button></form>
+      <details className="mt-5"><summary className="cursor-pointer">Mot de passe oublié</summary><form action={g} className="mt-3 grid gap-3"><label className="c"><span>Votre e-mail</span><input className="i" name="email" type="email" required /></label><button className="b">Recevoir un lien</button>{m.message && <p role="status">{m.message}</p>}</form></details></>}</div></main>;
+}
+export function MotDePasse() { const [m, f, a] = useActionState(changerMotDePasse, { message: "" }); return <main className="adm grid place-items-center p-5"><form action={f} className="grid w-full max-w-md gap-4 rounded-lg border border-solid border-trait bg-carte p-7"><h1>Choisir un mot de passe</h1><label className="c"><span>Nouveau mot de passe</span><input className="i" name="password" type="password" minLength={12} autoComplete="new-password" required /><small>12 caractères au minimum</small></label>{m.message && <p role="status">{m.message}</p>}<button className="b p" disabled={a}>Enregistrer le mot de passe</button></form></main>; }

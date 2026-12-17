@@ -1,0 +1,2973 @@
+{
+  "releve_le": "2026-12-17",
+  "perimetre": "48 publications les plus récentes de la maison repérées dans la grille, sur 548 (de décembre 2025 à décembre 2026). Presque toutes ont été ouvertes en détail, avec celles de la cheffe et de partenaires. 9 stories à la une consultées, la plupart en partie. 458 publications photographiques de 2018 à 2026 ont ensuite été parcourues en vignettes, et une centaine ouvertes. Les stories BTS, Costumer et Xmas 23 n’ont pas été parcourues.",
+  "prix": "Aucun prix n’a été trouvé dans les contenus consultés.",
+  "total": 95,
+  "produits": [
+    {
+      "nom": "Obsession",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2026"
+      ],
+      "description": "Sous un glaçage sombre et miroitant, les cannelures de la madeleine. À la coupe, le chocolat noir rencontre la noisette dans tous ses états : fondante, crémeuse, puis croquante et légèrement salée.",
+      "saveurs": [
+        "Chocolat noir",
+        "Noisette"
+      ],
+      "composition": [
+        "Brownie chocolat-noisette",
+        "Bouza noisette",
+        "Ganache légère noisette-chocolat",
+        "Noisettes caramélisées salées",
+        "Mousse au chocolat noir"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "preorder",
+      "saisonnier": true,
+      "date_publication": "2026-12-15",
+      "source": "https://www.instagram.com/p/Dg93QRHiNC5/",
+      "a_verifier": "Précommandes annoncées ouvertes (publication du 15/12). La story cite « bouza noisette », la publication « crème noisette » : la bouza est aussi une coupe de la maison. Nombre de personnes et prix à confirmer."
+    },
+    {
+      "nom": "Solaire",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2026"
+      ],
+      "description": "Un glaçage vert doré, presque d’olive. La pistache se fait biscuit, croustillant et mousse au miel ; la marmelade d’orange et la fleur d’oranger apportent la lumière.",
+      "saveurs": [
+        "Pistache",
+        "Orange",
+        "Fleur d’oranger",
+        "Miel"
+      ],
+      "composition": [
+        "Biscuit et croustillant pistache",
+        "Marmelade d’orange",
+        "Crémeux fleur d’oranger",
+        "Mousse pistache-miel"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": 8,
+          "personnes_max": 10,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "preorder",
+      "saisonnier": true,
+      "date_publication": "2026-12-13",
+      "source": "https://www.instagram.com/stories/highlights/17893568025691554/",
+      "a_verifier": "« Bûche pour 8 à 10 personnes » : lu sur la story du 17/12, chiffre à reconfirmer. Prix à confirmer."
+    },
+    {
+      "nom": "Alchimie",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2026"
+      ],
+      "description": "La création sans farine de la collection. La cheffe y associe l’artichaut au caramel et au chocolat au lait. Une mousse au chocolat au lait Hukambi 53 %, un caramel au beurre salé coulant et un crémeux artichaut, posés sur un biscuit noisette.",
+      "saveurs": [
+        "Caramel",
+        "Chocolat au lait",
+        "Noisette",
+        "Artichaut"
+      ],
+      "composition": [
+        "Biscuit noisette sans farine",
+        "Croustillant céréales",
+        "Crémeux artichaut",
+        "Praliné graines de courge",
+        "Caramel au beurre salé",
+        "Mousse au chocolat au lait Hukambi 53 %"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "preorder",
+      "saisonnier": true,
+      "date_publication": "2026-12-14",
+      "source": "https://www.instagram.com/stories/highlights/17893568025691554/",
+      "a_verifier": "La maison écrit « sans farine ». Ne pas traduire par « sans gluten » : la recette contient un croustillant aux céréales. Nombre de personnes et prix à confirmer."
+    },
+    {
+      "nom": "Vanille Pécan",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager",
+        "Pâtisseries individuelles"
+      ],
+      "collections": [
+        "Les signatures"
+      ],
+      "description": "La douceur de la vanille et le croquant de la noix de pécan. Présenté par la maison comme son best-seller, il existe en grand entremets et en format individuel.",
+      "saveurs": [
+        "Vanille",
+        "Noix de pécan"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Grand entremets",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        },
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-04-18",
+      "source": "https://www.instagram.com/p/DXSCK8TjO21/",
+      "a_verifier": "Également dans le carrousel DfHjBZPDA3a du 30/10/2026. Composition détaillée non publiée."
+    },
+    {
+      "nom": "Le Royal Chocolat Framboise",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [
+        "Les signatures"
+      ],
+      "description": "Un glaçage noir pailleté d’or, des framboises fraîches et, au cœur, une couche de fruit franche entre mousse et biscuit.",
+      "saveurs": [
+        "Chocolat noir",
+        "Framboise"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Entremets à partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-10-30",
+      "source": "https://www.instagram.com/p/DfHjBZPDA3a/",
+      "a_verifier": "Description établie d’après les photographies du carrousel. Composition à faire valider."
+    },
+    {
+      "nom": "Douceur d’Alep",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [
+        "Les signatures"
+      ],
+      "description": "Un entremets vert tendre, parsemé d’éclats de pistache et de framboise, où le fruit rouge tranche la rondeur de la pistache.",
+      "saveurs": [
+        "Pistache",
+        "Framboise"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Entremets à partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-10-30",
+      "source": "https://www.instagram.com/p/DfHjBZPDA3a/",
+      "a_verifier": "Description établie d’après les photographies du carrousel. Composition à faire valider."
+    },
+    {
+      "nom": "Le Royal Chocolat Caramel",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [
+        "Les signatures"
+      ],
+      "description": "La mousse au chocolat repose sur un caramel généreux et une base croustillante. Des noisettes entières signent le dessus.",
+      "saveurs": [
+        "Chocolat",
+        "Caramel",
+        "Noisette"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Entremets à partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-10-30",
+      "source": "https://www.instagram.com/p/DfHjBZPDA3a/",
+      "a_verifier": "Description établie d’après les photographies du carrousel. Composition à faire valider."
+    },
+    {
+      "nom": "Big Tiramisu",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [
+        "Les signatures"
+      ],
+      "description": "Le tiramisu revu en grand gâteau de partage, fini d’un voile de cacao.",
+      "saveurs": [
+        "Café",
+        "Cacao"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-10-30",
+      "source": "https://www.instagram.com/p/DfHjBZPDA3a/",
+      "a_verifier": "Saveurs déduites du nom et de la photographie : à confirmer."
+    },
+    {
+      "nom": "Choco Praliné Noisette",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [
+        "Les signatures"
+      ],
+      "description": "Un dôme de chocolat praliné posé sur un biscuit sombre, coiffé d’une noisette caramélisée.",
+      "saveurs": [
+        "Chocolat",
+        "Praliné",
+        "Noisette"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-04-14",
+      "source": "https://www.instagram.com/p/DXHwcOGDCW3/",
+      "a_verifier": "Un commentaire client évoque aussi une version miniature : à confirmer."
+    },
+    {
+      "nom": "Mousse au chocolat noir Caraïbe 66 %",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Desserts"
+      ],
+      "collections": [
+        "Les signatures"
+      ],
+      "description": "Une mousse au chocolat noir Caraïbe 66 %, à savourer en dessert à la carte ou à emporter en pot depuis la vitrine.",
+      "saveurs": [
+        "Chocolat noir"
+      ],
+      "composition": [
+        "Chocolat noir Caraïbe 66 %"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À la carte",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        },
+        {
+          "format": "En pot, à emporter",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-11-06",
+      "source": "https://www.instagram.com/p/DfZgomrDK3r/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Pain perdu pistache et framboise",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Desserts"
+      ],
+      "collections": [],
+      "description": "Un pain perdu doré, granola croquant, pistaches et framboises.",
+      "saveurs": [
+        "Pistache",
+        "Framboise"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-04-22",
+      "source": "https://www.instagram.com/p/DXcYl71jNII/",
+      "a_verifier": "Publication d’avril 2026 : présence à la carte actuelle à confirmer."
+    },
+    {
+      "nom": "Grand millefeuille floral",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [
+        "Les signatures"
+      ],
+      "description": "De grands millefeuilles en forme de fleur, à partager et sur commande. Trois saveurs : praliné noisette, pistache et cassis, chocolat et graines de courge.",
+      "saveurs": [
+        "Praliné",
+        "Noisette",
+        "Pistache",
+        "Cassis",
+        "Chocolat",
+        "Graines de courge"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Fleur Praliné Noisette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        },
+        {
+          "format": "Pistache Cassis",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        },
+        {
+          "format": "Chocolat et Graines de Courge",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-06-02",
+      "source": "https://www.instagram.com/p/DZFtEw2jEWx/",
+      "a_verifier": "Présenté pour la fête des mères 2026, « disponible sur commande ». Présence hors de cette période à confirmer."
+    },
+    {
+      "nom": "Millefeuille Fleur Noisette",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [
+        "Les signatures"
+      ],
+      "description": "Le croustillant du feuilletage et la douceur d’une crème à la noisette torréfiée, dressée en pétales.",
+      "saveurs": [
+        "Noisette"
+      ],
+      "composition": [
+        "Feuilletage",
+        "Crème à la noisette torréfiée"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-06-12",
+      "source": "https://www.instagram.com/p/DZfEefzjFbr/",
+      "a_verifier": "Existe aussi en pistache-cassis et chocolat-courge (publication du 31/05/2026, DZAI5q4jJrJ)."
+    },
+    {
+      "nom": "Tiramisu en coupe",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Desserts"
+      ],
+      "collections": [],
+      "description": "Servi en coupe et voilé de cacao. Devant son succès, la maison a annoncé le garder à la carte.",
+      "saveurs": [
+        "Café",
+        "Cacao"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-03-19",
+      "source": "https://www.instagram.com/p/DWFLY5yDNzz/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Bouza maison",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Desserts"
+      ],
+      "collections": [
+        "Ramadan 2026"
+      ],
+      "description": "Une bouza onctueuse, couronnée de noisettes.",
+      "saveurs": [
+        "Noisette"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "En coupe",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2026-03-13",
+      "source": "https://www.instagram.com/p/DV1sZovDPJW/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Zriga maison",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Desserts"
+      ],
+      "collections": [
+        "Ramadan 2026"
+      ],
+      "description": "La zriga de la maison, garnie de fruits secs torréfiés et d’une touche d’or.",
+      "saveurs": [
+        "Fruits secs"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "En coupe",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2026-03-15",
+      "source": "https://www.instagram.com/p/DV6zC20jHG1/",
+      "a_verifier": "Garniture décrite d’après la photographie : à faire valider."
+    },
+    {
+      "nom": "Fraisier",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [],
+      "description": "Le classique de la maison : une crème lisse, des fraises dressées tout autour et un éventail de fruit frais.",
+      "saveurs": [
+        "Fraise"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-02-10",
+      "source": "https://www.instagram.com/p/CofHq3EoOtK/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Entremets chocolat praliné",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [],
+      "description": "Une onctueuse mousse au chocolat noir, un praliné coulant et un glaçage au praliné. Il existe en plusieurs formats, à partir de 5 à 6 personnes.",
+      "saveurs": [
+        "Chocolat noir",
+        "Praliné",
+        "Noisette",
+        "Amande"
+      ],
+      "composition": [
+        "Mousse au chocolat noir",
+        "Praliné coulant",
+        "Croustillant praliné",
+        "Dacquoise amandes et noisettes",
+        "Glaçage au praliné"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": 5,
+          "personnes_max": 6,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2025-02-06",
+      "source": "https://www.instagram.com/p/DFvIkxvo0n6/",
+      "a_verifier": "Publié en 2025 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Fleur de toi",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [],
+      "description": "Une fleur blanche délicatement pochée à la main. Chaque pièce est unique.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2025-05-23",
+      "source": "https://www.instagram.com/p/DKAjXSWo9Zg/",
+      "a_verifier": "Créé pour la fête des mères 2025. Composition non publiée. Publié en 2025 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Fleur noire",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [],
+      "description": "Une alliance profonde : chocolat noir intense, caramel au miso et sésame noir, sculptés comme une fleur.",
+      "saveurs": [
+        "Chocolat noir",
+        "Caramel",
+        "Sésame noir",
+        "Miso"
+      ],
+      "composition": [
+        "Chocolat noir intense",
+        "Caramel au miso",
+        "Sésame noir"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2025-05-24",
+      "source": "https://www.instagram.com/p/DKCe9U2oB3W/",
+      "a_verifier": "Publié en 2025 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Cœur chocolat praliné",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [],
+      "description": "Un grand macaron au chocolat en forme de cœur, garni de crémeux Hukambi, de caramel au beurre salé et de praliné.",
+      "saveurs": [
+        "Chocolat",
+        "Caramel",
+        "Praliné"
+      ],
+      "composition": [
+        "Macaron chocolat",
+        "Crémeux Hukambi",
+        "Caramel au beurre salé",
+        "Praliné"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-05-24",
+      "source": "https://www.instagram.com/p/C7V_9olohUJ/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Cœur framboise et passion",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [],
+      "description": "Un grand macaron rose en forme de cœur, où la framboise répond au fruit de la passion.",
+      "saveurs": [
+        "Framboise",
+        "Fruit de la passion"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-05-23",
+      "source": "https://www.instagram.com/p/C7UZLUfIuZX/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Cœur Hukambi et passion",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [],
+      "description": "Une mousse au chocolat Hukambi veloutée, marquée d’un cœur de fruit de la passion.",
+      "saveurs": [
+        "Chocolat au lait",
+        "Fruit de la passion",
+        "Noisette"
+      ],
+      "composition": [
+        "Mousse au chocolat Hukambi",
+        "Gelée de fruit de la passion",
+        "Pulpe de fruit de la passion",
+        "Croustillant praliné noisette",
+        "Biscuit à la noisette"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-02-09",
+      "source": "https://www.instagram.com/p/C3I3QLqLode/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Gâteau au chocolat",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [],
+      "description": "Une mousse généreuse sur un biscuit sombre, le tout poudré de cacao.",
+      "saveurs": [
+        "Chocolat"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-12-05",
+      "source": "https://www.instagram.com/p/C0fB44bL-JB/",
+      "a_verifier": "La légende dit seulement « Chocolate please ! » : nom et recette à confirmer. Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tokyo",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Un dôme clair, délicat et audacieux, au cœur contrasté.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-04-24",
+      "source": "https://www.instagram.com/p/CrbHSOSI1C2/",
+      "a_verifier": "Composition non publiée. Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Pistache et rose",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Un subtil mélange entre la rose et la pistache, sur une pâte bordée d’éclats.",
+      "saveurs": [
+        "Pistache",
+        "Rose"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-03-22",
+      "source": "https://www.instagram.com/p/C40UJAWIV5i/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Au cœur de la rose",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Une crème blanche montée en spirale, un cœur de framboise et des grains de grenade.",
+      "saveurs": [
+        "Rose",
+        "Framboise",
+        "Grenade"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-11-06",
+      "source": "https://www.instagram.com/p/DCCmHfjoeq7/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Pétale d’oasis",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Une mousse à la fleur d’oranger, un crémeux de dattes et un croustillant de sésame, sous un glaçage lisse comme un galet.",
+      "saveurs": [
+        "Fleur d’oranger",
+        "Datte",
+        "Sésame",
+        "Amande"
+      ],
+      "composition": [
+        "Mousse à la fleur d’oranger",
+        "Crémeux de dattes",
+        "Croustillant de sésame",
+        "Biscuit aux amandes"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-08-06",
+      "source": "https://www.instagram.com/p/CpIFqMWIDMR/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Passion mangue",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Un palet breton, une crème à la vanille et au fromage, un ruban de mangue et la pulpe d’un fruit de la passion.",
+      "saveurs": [
+        "Fruit de la passion",
+        "Mangue",
+        "Vanille"
+      ],
+      "composition": [
+        "Palet breton reconstitué",
+        "Crème à la vanille et au fromage",
+        "Crémeux de mangue",
+        "Pulpe de fruit de la passion"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-11-04",
+      "source": "https://www.instagram.com/p/CzO1l6VoWPf/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Cheesecake aux fruits des bois",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Une crème fraîche et dense sur un fond sablé, bordée d’un ruban de fruits des bois.",
+      "saveurs": [
+        "Fruits rouges"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-10-27",
+      "source": "https://www.instagram.com/p/Cy6MZX9IfiN/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Citron, fraise et pesto basilic",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Un dôme au citron nappé de fraise, entouré de meringues et relevé d’un pesto de basilic.",
+      "saveurs": [
+        "Citron",
+        "Fraise",
+        "Basilic"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-07-27",
+      "source": "https://www.instagram.com/p/C97NRvwoERI/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Citron et pesto basilic",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Un lingot au citron, une meringue dorée et quelques touches de pesto au basilic.",
+      "saveurs": [
+        "Citron",
+        "Basilic"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-08-17",
+      "source": "https://www.instagram.com/p/CwCfnaQIaRG/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Pêche, abricot et romarin",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Trois sortes de pêches et de l’abricot, infusés à froid avec du romarin vert, sur une mousse au fromage frais.",
+      "saveurs": [
+        "Pêche",
+        "Abricot",
+        "Romarin"
+      ],
+      "composition": [
+        "Compotée de pêches et d’abricot au romarin vert",
+        "Mousse au fromage frais"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-07-07",
+      "source": "https://www.instagram.com/p/C9FqEaZtDqR/",
+      "a_verifier": "Légende lue en partie. Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Courge, mangue et thym",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Courges d’été, mangue et thym : la première pièce d’une série de desserts aux légumes.",
+      "saveurs": [
+        "Courge",
+        "Mangue",
+        "Thym"
+      ],
+      "composition": [
+        "Pâte à la poudre de graines de courge",
+        "Crémeux et mousse de courge",
+        "Dés de courge marinés à froid"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-07-13",
+      "source": "https://www.instagram.com/p/C9Xo2X9IdZ2/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Cœur framboise",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Un cylindre velouté, marqué d’un cœur de framboise et d’une touche d’or.",
+      "saveurs": [
+        "Framboise"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-02-20",
+      "source": "https://www.instagram.com/p/C3ke2cjIOQZ/",
+      "a_verifier": "Saveur déduite de la photographie. Saint-Valentin 2024. Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Millefeuille pistache et framboise",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Pâte feuilletée maison, croustillant à la pistache, crème et mousse à la pistache, coulis de framboise.",
+      "saveurs": [
+        "Pistache",
+        "Framboise"
+      ],
+      "composition": [
+        "Pâte feuilletée maison",
+        "Croustillant à la pistache",
+        "Crème et mousse à la pistache",
+        "Coulis de framboise"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-10-15",
+      "source": "https://www.instagram.com/p/DBJ3STWovhb/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Millefeuille vanille, framboise et caramel",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Vanille, framboise et caramel au beurre salé, entre deux feuilletages croustillants.",
+      "saveurs": [
+        "Vanille",
+        "Framboise",
+        "Caramel"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-09-28",
+      "source": "https://www.instagram.com/p/DAeE_hqIs-4/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Millefeuille pistache et cassis",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "La version individuelle du millefeuille fleur : pistache et cassis entre deux feuilletages.",
+      "saveurs": [
+        "Pistache",
+        "Cassis"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-05-31",
+      "source": "https://www.instagram.com/p/DZAI5q4jJrJ/",
+      "a_verifier": "Publié en 2026 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Millefeuille chocolat et graines de courge",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [],
+      "description": "Un feuilletage au cacao, des pétales de crème au chocolat et un cœur de graines de courge.",
+      "saveurs": [
+        "Chocolat",
+        "Graines de courge"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-05-31",
+      "source": "https://www.instagram.com/p/DZAI5q4jJrJ/",
+      "a_verifier": "Publié en 2026 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Pain perdu au caramel beurre salé",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Desserts"
+      ],
+      "collections": [],
+      "description": "Une brioche maison dorée, une chantilly à la vanille de Madagascar et un caramel au beurre salé.",
+      "saveurs": [
+        "Caramel",
+        "Vanille"
+      ],
+      "composition": [
+        "Brioche maison",
+        "Chantilly à la vanille de Madagascar",
+        "Caramel au beurre salé"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2025-11-25",
+      "source": "https://www.instagram.com/p/DRfQsDejFhf/",
+      "a_verifier": "De nouveau publié le 31/08/2026 (DctUZDLDFs9) comme « signature ». Publié en 2025 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Figue, miel et chèvre",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Desserts"
+      ],
+      "collections": [],
+      "description": "Des figues fraîches, un filet de miel et la douceur d’un fromage de chèvre.",
+      "saveurs": [
+        "Figue",
+        "Miel"
+      ],
+      "composition": [
+        "Figue",
+        "Miel",
+        "Fromage de chèvre"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-09-03",
+      "source": "https://www.instagram.com/p/C_dmz8JIZ1U/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Dessert Nectar",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Desserts"
+      ],
+      "collections": [],
+      "description": "Un anneau rose, des pétales, un granola doré et un jus versé devant l’invité. Créé autour du parfum Givenchy Nectar.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": false,
+      "date_publication": "2026-04-24",
+      "source": "https://www.instagram.com/p/DXhxWycjOgE/",
+      "a_verifier": "Créé pour un atelier avec Givenchy, avril 2026. Composition non publiée. Publié en 2026 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tarte aux framboises",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "Une pâte dorée, une couronne de crème et des framboises entières.",
+      "saveurs": [
+        "Framboise"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-07-14",
+      "source": "https://www.instagram.com/p/DayEvOhsmpr/",
+      "a_verifier": "Visible dans le film de la carte d’été 2026. Nom descriptif à confirmer. Publié en 2026 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tarte à la pêche",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "Des pêches fraîches, des pointes de crème et de fines tuiles de fruit.",
+      "saveurs": [
+        "Pêche"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-07-14",
+      "source": "https://www.instagram.com/p/DayEvOhsmpr/",
+      "a_verifier": "Visible dans le film de la carte d’été 2026. Nom descriptif à confirmer. Publié en 2026 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tarte figue et pistache",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "Des dizaines de quartiers de figue dressés sur une tarte à la pistache, avec un coulis de framboise.",
+      "saveurs": [
+        "Figue",
+        "Pistache",
+        "Framboise"
+      ],
+      "composition": [
+        "Figue",
+        "Pistache",
+        "Coulis de framboise"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-09-11",
+      "source": "https://www.instagram.com/p/C_yWE3rodJf/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tartelette aux figues",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "La figue de fin d’été, posée en quartiers sur une pâte sablée.",
+      "saveurs": [
+        "Figue"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-09-12",
+      "source": "https://www.instagram.com/p/CxGCYJpI2bF/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tarte fleur de caramel",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "Un biscuit au chocolat, une ganache au chocolat noir et un caramel dressé en rubans.",
+      "saveurs": [
+        "Chocolat noir",
+        "Caramel"
+      ],
+      "composition": [
+        "Biscuit au chocolat",
+        "Ganache au chocolat noir",
+        "Caramel"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2025-11-06",
+      "source": "https://www.instagram.com/p/DQuYS-LjKLk/",
+      "a_verifier": "Publié en 2025 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tarte au citron meringuée",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "Un citron confit plein de peps sous une meringue italienne tout juste dorée.",
+      "saveurs": [
+        "Citron"
+      ],
+      "composition": [
+        "Citron confit",
+        "Meringue italienne"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-03-02",
+      "source": "https://www.instagram.com/p/CpSp8hbLdKz/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tarte à la noisette",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "Un praliné brillant, une couronne de noisettes et une pâte fondante.",
+      "saveurs": [
+        "Noisette",
+        "Praliné"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-04-05",
+      "source": "https://www.instagram.com/p/Cqqkii3tnPr/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tarte raisin et vanille",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "Des lamelles de raisin disposées en fleur sur une crème à la vanille.",
+      "saveurs": [
+        "Raisin",
+        "Vanille"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-08-20",
+      "source": "https://www.instagram.com/p/CwLZMhmLqG7/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Tartelettes fraise et pistache",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "Des fraises dressées sur une crème de pistache, dans une pâte sablée.",
+      "saveurs": [
+        "Fraise",
+        "Pistache"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-02-05",
+      "source": "https://www.instagram.com/p/CoSXem2IZF2/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Flan vanille",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "Le flan comme on l’aime. Il existe aussi au praliné, à la pistache et au chocolat.",
+      "saveurs": [
+        "Vanille"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-02-29",
+      "source": "https://www.instagram.com/p/C38R8kLroNP/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Flan chocolat",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Tartes et flans"
+      ],
+      "collections": [],
+      "description": "La version au chocolat du flan de la maison.",
+      "saveurs": [
+        "Chocolat"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-03-04",
+      "source": "https://www.instagram.com/p/C4GjCJALoj2/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Paris-Brest à la noisette",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Éclairs et choux"
+      ],
+      "collections": [],
+      "description": "Un chou craquelin débordant de crème à la noisette.",
+      "saveurs": [
+        "Noisette",
+        "Praliné"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-03-03",
+      "source": "https://www.instagram.com/p/CpVJPq2IXSQ/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Éclair praliné",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Éclairs et choux"
+      ],
+      "collections": [],
+      "description": "Une pâte à choux craquelin, un praliné coulant et une crème noisette.",
+      "saveurs": [
+        "Praliné",
+        "Noisette"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-03-28",
+      "source": "https://www.instagram.com/p/C5D3-ASo6YV/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Éclair rose et framboise",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Éclairs et choux"
+      ],
+      "collections": [],
+      "description": "Un cœur de framboise dans une crème légère, des amandes et des pétales de rose.",
+      "saveurs": [
+        "Framboise",
+        "Rose",
+        "Amande"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-03-28",
+      "source": "https://www.instagram.com/p/C5D3-ASo6YV/",
+      "a_verifier": "Saveurs lues sur la photographie : à confirmer. Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Éclair passion",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Éclairs et choux"
+      ],
+      "collections": [],
+      "description": "Un éclair au fruit de la passion, vif et solaire.",
+      "saveurs": [
+        "Fruit de la passion"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2023-05-21",
+      "source": "https://www.instagram.com/p/CsghRtjo5pC/",
+      "a_verifier": "Publié en 2023 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Madeleines",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Goûter et viennoiseries"
+      ],
+      "collections": [],
+      "description": "Celles qui donnent leur nom à la maison, au cœur gourmand.",
+      "saveurs": [
+        "Noisette"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2022-11-29",
+      "source": "https://www.instagram.com/p/CljwWqyrhH4/",
+      "a_verifier": "Offre actuelle à confirmer. Publié en 2022 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Cookie praliné noisette",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Goûter et viennoiseries"
+      ],
+      "collections": [],
+      "description": "Un cookie nappé de praliné et couvert d’éclats.",
+      "saveurs": [
+        "Praliné",
+        "Noisette"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-12-04",
+      "source": "https://www.instagram.com/p/DDKhnEZoz-e/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Cookie rose, pistache et framboise",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Goûter et viennoiseries"
+      ],
+      "collections": [],
+      "description": "Pistache, framboise et pétales de rose sur une pâte dorée.",
+      "saveurs": [
+        "Pistache",
+        "Framboise",
+        "Rose"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-12-04",
+      "source": "https://www.instagram.com/p/DDKhnEZoz-e/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Cookie chocolat noir et framboise",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Goûter et viennoiseries"
+      ],
+      "collections": [],
+      "description": "Un cookie au chocolat noir, garni de framboises acidulées.",
+      "saveurs": [
+        "Chocolat noir",
+        "Framboise"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-11-27",
+      "source": "https://www.instagram.com/p/DC4oaR_oF0n/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Cake à la noisette",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Goûter et viennoiseries"
+      ],
+      "collections": [],
+      "description": "Un cake moelleux sous un praliné et un enrobage au chocolat.",
+      "saveurs": [
+        "Noisette",
+        "Praliné",
+        "Chocolat"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2024-11-16",
+      "source": "https://www.instagram.com/p/DCcL23LoMeT/",
+      "a_verifier": "Publié en 2024 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Pain aux raisins",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Goûter et viennoiseries"
+      ],
+      "collections": [],
+      "description": "Une viennoiserie roulée et dorée, à emporter ou avec un café.",
+      "saveurs": [
+        "Raisin"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2025-02-08",
+      "source": "https://www.instagram.com/p/DF0RmmMoDRa/",
+      "a_verifier": "Publié en 2025 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Pain au chocolat",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Goûter et viennoiseries"
+      ],
+      "collections": [],
+      "description": "Une viennoiserie artisanale au pur beurre, avec du miel et une pointe de sel, sans améliorants.",
+      "saveurs": [
+        "Chocolat"
+      ],
+      "composition": [
+        "Pur beurre",
+        "Miel",
+        "Sel"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2021-09-17",
+      "source": "https://www.instagram.com/p/CT7CSYnIKA6/",
+      "a_verifier": "Publié en 2021 : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Rubis",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [
+        "Saint-Valentin 2026"
+      ],
+      "description": "Un cœur de chocolat noir et de fruits rouges, créé pour la Saint-Valentin 2026.",
+      "saveurs": [
+        "Chocolat noir",
+        "Fruits rouges"
+      ],
+      "composition": [
+        "Chocolat ombré",
+        "Chocolat noir",
+        "Fruits rouges"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2026-02-12",
+      "source": "https://www.instagram.com/p/DUq33LdDOSq/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Éclat",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Pâtisseries individuelles"
+      ],
+      "collections": [
+        "Saint-Valentin 2026"
+      ],
+      "description": "Le praliné noisette éclairé par un confit de citron, créé pour la Saint-Valentin 2026.",
+      "saveurs": [
+        "Noisette",
+        "Citron"
+      ],
+      "composition": [
+        "Praliné noisette",
+        "Confit de citron"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Individuel",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2026-02-12",
+      "source": "https://www.instagram.com/p/DUq33LdDOSq/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Galette amande",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Galettes et brioche"
+      ],
+      "collections": [
+        "Épiphanie 2026"
+      ],
+      "description": "Un feuilletage rayé et doré qui craque, une garniture d’amande fondante.",
+      "saveurs": [
+        "Amande"
+      ],
+      "composition": [
+        "Feuilletage",
+        "Amande"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2026-01-20",
+      "source": "https://www.instagram.com/p/DTvnR66DJzl/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Galette pistache",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Galettes et brioche"
+      ],
+      "collections": [
+        "Épiphanie 2026"
+      ],
+      "description": "La galette de la maison dans sa version à la pistache.",
+      "saveurs": [
+        "Pistache"
+      ],
+      "composition": [
+        "Feuilletage",
+        "Pistache"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2026-01-11",
+      "source": "https://www.instagram.com/p/DTYVEPCjNjv/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Galette chocolat framboise",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Galettes et brioche"
+      ],
+      "collections": [
+        "Épiphanie 2026"
+      ],
+      "description": "La version au chocolat et à la framboise, sous un feuilletage couleur cacao.",
+      "saveurs": [
+        "Chocolat",
+        "Framboise"
+      ],
+      "composition": [
+        "Feuilletage",
+        "Chocolat",
+        "Framboise"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2026-01-29",
+      "source": "https://www.instagram.com/p/DUGWXaejKCA/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Brioche des rois",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Galettes et brioche"
+      ],
+      "collections": [
+        "Épiphanie 2026"
+      ],
+      "description": "Une couronne briochée, parsemée de sucre et d’éclats de pistache.",
+      "saveurs": [
+        "Pistache"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2026-01-29",
+      "source": "https://www.instagram.com/p/DUGWXaejKCA/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Galette cacao et noix de pécan",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Galettes et brioche"
+      ],
+      "collections": [],
+      "description": "Un feuilletage au cacao, une crème de chocolat noir, une ganache au chocolat au lait et des noix de pécan caramélisées.",
+      "saveurs": [
+        "Chocolat noir",
+        "Chocolat au lait",
+        "Noix de pécan"
+      ],
+      "composition": [
+        "Feuilletage au cacao",
+        "Crème de chocolat noir",
+        "Ganache chocolat au lait et noix de pécan",
+        "Noix de pécan caramélisées"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À partager",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2025-01-26",
+      "source": "https://www.instagram.com/p/DFSsi8YIlZl/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Bûche chocolat ombré et pistache d’Alep",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2024"
+      ],
+      "description": "Le chocolat Ombré 53 % et la pistache d’Alep, sous des papillons de chocolat.",
+      "saveurs": [
+        "Chocolat",
+        "Pistache"
+      ],
+      "composition": [
+        "Chocolat Ombré 53 %",
+        "Pistache d’Alep"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2024-12-23",
+      "source": "https://www.instagram.com/p/DD7lJUBIxKR/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Bûche tiramisu",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2024"
+      ],
+      "description": "La douceur du tiramisu en bûche, sous un voile de cacao.",
+      "saveurs": [
+        "Café",
+        "Vanille"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2024-12-22",
+      "source": "https://www.instagram.com/p/DD48u-yIgpw/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Bûche pistache, framboise et rose",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2024"
+      ],
+      "description": "Douceur, fraîcheur et élégance dans un glaçage rose poudré.",
+      "saveurs": [
+        "Pistache",
+        "Framboise",
+        "Rose"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2024-12-19",
+      "source": "https://www.instagram.com/p/DDwxrFSIP6Y/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Bûche vanille et agrumes",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2024"
+      ],
+      "description": "Une combinaison de citrus et de vanille, née d’une rencontre avec un parfum.",
+      "saveurs": [
+        "Vanille",
+        "Agrumes"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2024-12-16",
+      "source": "https://www.instagram.com/p/DDpXa-8IfcQ/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Bûche pain perdu",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2025"
+      ],
+      "description": "Gourmande et réconfortante : mousse brioche, caramel au beurre salé et crémeux de banane, sous une crème en vagues.",
+      "saveurs": [
+        "Caramel",
+        "Banane"
+      ],
+      "composition": [
+        "Mousse brioche",
+        "Caramel au beurre salé",
+        "Crémeux onctueux de banane",
+        "Croustillant de pain grillé"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2025-12-22",
+      "source": "https://www.instagram.com/p/DSk9YoKDJ7x/",
+      "a_verifier": "Collection 2025, remplacée par les madeleines-bûches."
+    },
+    {
+      "nom": "Bûche pistache framboise",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2025"
+      ],
+      "description": "Autour de la pistache, biscuit et croustillant se répondent. La framboise apporte la fraîcheur, une namelaka à la fleur de sel conclut.",
+      "saveurs": [
+        "Pistache",
+        "Framboise"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2025-12-20",
+      "source": "https://www.instagram.com/p/DSf8Fh3DLNA/",
+      "a_verifier": "Collection 2025."
+    },
+    {
+      "nom": "Bûche praliné noisette et fruit de la passion",
+      "statut": "archived",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2025"
+      ],
+      "description": "",
+      "saveurs": [
+        "Praliné",
+        "Noisette",
+        "Fruit de la passion"
+      ],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "unavailable",
+      "saisonnier": true,
+      "date_publication": null,
+      "source": "https://www.instagram.com/stories/highlights/18104736367673540/",
+      "a_verifier": "Collection 2025."
+    },
+    {
+      "nom": "Bûche vanille de Madagascar et noix de pécan",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2025"
+      ],
+      "description": "Vanille de Madagascar et noix de pécan, du biscuit à la mousse.",
+      "saveurs": [
+        "Vanille",
+        "Noix de pécan"
+      ],
+      "composition": [
+        "Biscuit joconde",
+        "Croustillant",
+        "Crémeux vanille",
+        "Crème noix de pécan",
+        "Éclats de noix de pécan",
+        "Mousse à la vanille de Madagascar"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2025-12-29",
+      "source": "https://www.instagram.com/p/DS22cXejFN6/",
+      "a_verifier": "Collection 2025."
+    },
+    {
+      "nom": "Bûche chocolat noir, caramel et cacahuète",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2025"
+      ],
+      "description": "Le croquant de la cacahuète, la rondeur du chocolat au lait, la profondeur du chocolat noir.",
+      "saveurs": [
+        "Chocolat noir",
+        "Caramel",
+        "Cacahuète"
+      ],
+      "composition": [
+        "Crémeux chocolat au lait",
+        "Caramel au beurre salé",
+        "Cacahuète"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2025-12-26",
+      "source": "https://www.instagram.com/p/DSvR16cDPWD/",
+      "a_verifier": "Collection 2025."
+    },
+    {
+      "nom": "Bûche chocolat et noix de cajou",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "Bûches de fin d’année"
+      ],
+      "collections": [
+        "Collection de fin d’année 2025"
+      ],
+      "description": "La douceur du cajou, le caractère du chocolat noir, la surprise des baies roses.",
+      "saveurs": [
+        "Chocolat noir",
+        "Noix de cajou"
+      ],
+      "composition": [
+        "Biscuit cajou",
+        "Croustillant aux céréales",
+        "Crémeux cajou au poivre rose",
+        "Mousse au chocolat noir"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "La bûche",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "off_season",
+      "saisonnier": true,
+      "date_publication": "2025-12-18",
+      "source": "https://www.instagram.com/p/DSagIwFjDEo/",
+      "a_verifier": "Collection 2025. La story la présente comme « bûche sans gluten » : mention à ne reprendre qu’avec l’accord écrit de la maison."
+    },
+    {
+      "nom": "Pièce montée",
+      "statut": "draft",
+      "verification": "to_verify",
+      "categories": [
+        "Gâteaux à partager"
+      ],
+      "collections": [],
+      "description": "",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "Sur mesure",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": null,
+      "source": "https://www.instagram.com/stories/highlights/17892010787935842/",
+      "a_verifier": "Story à la une « Pièces Montées ». Conditions, délais et tarifs inconnus."
+    },
+    {
+      "nom": "Poulet basse température",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Un poulet cuit lentement, présenté par la maison comme un plat du brunch au dîner.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-11-13",
+      "source": "https://www.instagram.com/p/DfrmQf-DIh5/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Patate douce rôtie",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Patate douce rôtie, poulet, œuf mollet et noix grillées.",
+      "saveurs": [],
+      "composition": [
+        "Patate douce rôtie",
+        "Poulet",
+        "Œuf mollet",
+        "Noix grillées"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-10-23",
+      "source": "https://www.instagram.com/p/De1ek8MDHUB/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Velouté butternut",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Un velouté parfumé à l’ail confit, accompagné d’une mouillette de saumon mariné.",
+      "saveurs": [],
+      "composition": [
+        "Courge butternut",
+        "Mouillette de saumon mariné au romarin et à l’huile de noisette",
+        "Crémeux d’ail confit",
+        "Graines de courge"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-10-09",
+      "source": "https://www.instagram.com/p/DeRZ-IzjBbE/",
+      "a_verifier": "Composition publiée le 15/04/2026 (DXKTEc8DK_O), de retour à la carte en octobre."
+    },
+    {
+      "nom": "Aubergine fumée",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "L’aubergine dans ce qu’elle a de fumé, de fondant et de crémeux, servie en entrée.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-09-04",
+      "source": "https://www.instagram.com/p/Dc3oH3njKFq/",
+      "a_verifier": "Une story la dit vegan, la publication végétarienne : à clarifier."
+    },
+    {
+      "nom": "Tarte Tatin salée",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "La Tatin en version salée, tomates et fromage frais.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-09-22",
+      "source": "https://www.instagram.com/p/DdmOwwQDOMA/",
+      "a_verifier": "La publication dit « Tarte Tatin ». Garniture décrite d’après la photographie."
+    },
+    {
+      "nom": "Burrata fruitée",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Une burrata entourée de fruits, sur la carte d’été 2026.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-07-29",
+      "source": "https://www.instagram.com/p/DbYTZ1HjOtZ/",
+      "a_verifier": "Carte d’été : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Crevette Roll",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Crevettes fraîches, mayonnaise sans œufs, pomme croquante, aneth et une pointe de sriracha.",
+      "saveurs": [],
+      "composition": [
+        "Crevettes fraîches",
+        "Mayonnaise sans œufs",
+        "Pomme",
+        "Aneth",
+        "Sriracha"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-03-05",
+      "source": "https://www.instagram.com/p/DVgm1dYDFJR/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Croque-monsieur truffé",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Comté fondant, filet de poulet fumé, roquette fraîche et copeaux de champignons.",
+      "saveurs": [],
+      "composition": [
+        "Comté",
+        "Filet de poulet fumé",
+        "Roquette",
+        "Copeaux de champignons"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-02-28",
+      "source": "https://www.instagram.com/p/DVTvCtbDCWM/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Focaccia",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Focaccia garnie de jambon traditionnel, burrata, pesto, tomate et roquette.",
+      "saveurs": [],
+      "composition": [
+        "Jambon traditionnel",
+        "Burrata",
+        "Pesto",
+        "Tomate",
+        "Roquette"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-02-21",
+      "source": "https://www.instagram.com/p/DVCHsLpjARP/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Jambon beurre",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Le jambon beurre de la maison.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-03-29",
+      "source": "https://www.instagram.com/p/DWeq5MPjCLy/",
+      "a_verifier": ""
+    },
+    {
+      "nom": "Signature Peach Iced Tea",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Le thé glacé signature, à la pêche.",
+      "saveurs": [],
+      "composition": [
+        "Thé",
+        "Pêche"
+      ],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-08-19",
+      "source": "https://www.instagram.com/p/DcOhJHlMDh9/",
+      "a_verifier": "Boisson d’été : présence actuelle à confirmer."
+    },
+    {
+      "nom": "Assiette méditerranéenne",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Un poulpe rôti, des légumes croquants, de l’aneth et des fruits rouges.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-07-22",
+      "source": "https://www.instagram.com/p/DbGJ3q_DE3r/",
+      "a_verifier": "La légende évoque « une assiette aux notes méditerranéennes » : nom et garniture à confirmer."
+    },
+    {
+      "nom": "Le brunch",
+      "statut": "published",
+      "verification": "verified",
+      "categories": [
+        "À table"
+      ],
+      "collections": [],
+      "description": "Le brunch de la maison, servi le week-end.",
+      "saveurs": [],
+      "composition": [],
+      "prix_millimes": null,
+      "formats": [
+        {
+          "format": "À l’assiette",
+          "personnes_min": null,
+          "personnes_max": null,
+          "grammage": null
+        }
+      ],
+      "disponibilite": "ask",
+      "saisonnier": false,
+      "date_publication": "2026-11-27",
+      "source": "https://www.instagram.com/p/DgPowwkCBE9/",
+      "a_verifier": "Formule et horaires à confirmer."
+    }
+  ]
+}
