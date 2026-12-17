@@ -13,25 +13,22 @@
     "typecheck": "tsc --noEmit",
     "demo:html": "node scripts/build-demo-html.mjs",
     "test": "node --import tsx --test tests/unit/*.test.ts",
-    "test:db": "node --import tsx --test tests/db/*.test.ts",
     "test:e2e": "playwright test",
-    "seed:sql": "node --import tsx scripts/generate-seed-sql.ts",
-    "inventories": "node --import tsx scripts/generate-inventories.ts"
+    "inventories": "node --import tsx scripts/generate-inventories.ts",
+    "appwrite:setup": "node --import tsx scripts/appwrite-setup.ts"
   },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^5.3.1",
     "@fontsource-variable/lora": "^5.3.1",
-    "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.120.1",
     "lucide-react": "^1.94.0",
     "next": "^16.5.3",
+    "node-appwrite": "^23.1.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@electric-sql/pglite": "^0.6.3",
     "@playwright/test": "^1.66.0",
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/postcss": "^4.3.5",
